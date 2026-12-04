@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1b27,50%3A70a5fd,100%3Abf91f3&height=200&section=header&text=Saket%20Jha&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20and%20Maths%20Enthusiast%20%E2%80%A2%20NITK%20Surathkal&descAlignY=60&descSize=18" width="100%" alt="Saket Jha Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1b27,50%3A70a5fd,100%3Abf91f3&height=200&section=header&text=Saket%20Jha&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=saketjha0324%40gmail.com&descAlignY=60&descSize=18" width="100%" alt="Saket Jha Header" />
 </div>
 
 <div align="center">
