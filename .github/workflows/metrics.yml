@@ -22,14 +22,14 @@ jobs:
         uses: ryo-ma/github-profile-trophy@master
         with:
           username: ${{ github.repository_owner }}
-          output_path: trophy.svg
+          output_path: ./assets/trophy.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           theme: tokyonight
 
       - name: Commit and Push Trophy SVG
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          file_pattern: trophy.svg
+          file_pattern: assets/trophy.svg
           commit_message: "chore: update github trophy svg"
           commit_user_name: "github-actions[bot]"
           commit_user_email: "41898282+github-actions[bot]@users.noreply.github.com"

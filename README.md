@@ -102,7 +102,7 @@ Apart from tech and gaming, I also enjoy listening to music, which is probably t
 ## 🏆 GitHub Trophies & Achievements
 
 <div align="center">
-  <img src="./trophy.svg" alt="Saket's GitHub Trophies" />
+  <img src="./assets/trophy.svg" alt="Saket's GitHub Trophies" />
 </div>
 
 <div align="center">
