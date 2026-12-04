@@ -1,3 +1,33 @@
+<!-- Header Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1b27,50%3A70a5fd,100%3Abf91f3&height=200&section=header&text=Saket%20Jha&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Maths%20Enthusiast%20%E2%80%A2%20NITK%20Surathkal&descAlignY=60&descSize=18" width="100%" alt="Saket Jha Header" />
+</div>
+
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&repeat=false&width=520&lines=Hola+amigo!+Welcome+to+my+GitHub+%F0%9F%91%8B" alt="Typing SVG" />
+  </a>
+</div>
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-70a5fd?style=for-the-badge&logo=githubpages&logoColor=white)](https://saketjha34.github.io/)
+[![Projects](https://img.shields.io/badge/Projects-5c7cfa?style=for-the-badge&logo=rocket&logoColor=white)](https://saketjha34.github.io/projects/)
+[![Work Experience](https://img.shields.io/badge/Work%20Experience-38bdae?style=for-the-badge&logo=briefcase&logoColor=white)](https://saketjha34.github.io/experience/)
+[![Blogs](https://img.shields.io/badge/Blogs-bf91f3?style=for-the-badge&logo=hashnode&logoColor=white)](https://saketjha34.github.io/blog/)
+[![Resume](https://img.shields.io/badge/Resume-2ea043?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1G5dB2H8XVRCqwfngTUVFXZ7TrmkH2mSe/view?usp=drive_link)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saketjha34)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saketjha0324@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=saketjha34&color=70a5fd&style=for-the-badge&label=VIEWS)
+
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A1a1b27,50%3A70a5fd,100%3Abf91f3&height=3" width="100%" alt="Divider" />
+</div>
+
+## 👨‍💻 About Me
+
 *Hola amigo!*
 
 This is Saket. I am currently studying at the National Institute of Technology Karnataka (NITK), Mangalore, India. I was born and brought up in Mumbai, Maharashtra, where I spent most of my early years.
@@ -13,40 +43,112 @@ I also enjoy playing video games, especially PC games such as horror, adventure,
 Another hobby I really enjoy is writing about my experiences and projects. I regularly document what I learn while building systems or working on new ideas.
 
 - **[Blogs](https://saketjha34.github.io/blog/)** 
-- **[Projects](https://saketjha34.github.io/projects/)**
-- **[Work Experience](https://saketjha34.github.io/experience/kalppo/)**
+- **[Work Experience](https://saketjha34.github.io/experience/)**
 
 Apart from tech and gaming, I also enjoy listening to music, which is probably the one thing I enjoy the most during long coding sessions or while relaxing after a busy day.
 
-- 📫 How to reach me **saketjha0324@gmail.com**
-- 👨‍💻 All of my projects are available at **[Portfolio](https://saketjha34.github.io/)**
-- 📝 I regularly write articles on **[Medium](https://www.linkedin.com/in/saketjha34/)**
-- 📄 Know about my experiences **[Resume](https://drive.google.com/file/d/1G5dB2H8XVRCqwfngTUVFXZ7TrmkH2mSe/view?usp=drive_link)**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/saketjha34" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="saketjha34" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/saketjha34" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="saketjha34" height="30" width="40" /></a>
-</p>
-
-
-[![](https://visitcount.itsvg.in/api?id=saketjha34&icon=1&color=4)](https://visitcount.itsvg.in)
-
-
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A1a1b27,50%3A70a5fd,100%3Abf91f3&height=3" width="100%" alt="Divider" />
 </div>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=saketjha34&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+## 🛠️ Languages & Tools
 
+<div align="center">
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/aws" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=aws" alt="aws" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/cplusplus" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/django" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=django" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/docker" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/fastapi" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=fastapi" alt="fastapi" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flask" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flask" alt="flask" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/gcp" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=gcp" alt="gcp" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/huggingface" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/huggingface" alt="huggingface" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jupyter" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/keras" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" alt="keras" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/kubernetes" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=kubernetes" alt="kubernetes" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/langchain" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="langchain" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/matplotlib" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mlflow" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/mlflow/0194E2" alt="mlflow" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nginx" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nginx" alt="nginx" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/numpy" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/opencv" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=opencv" alt="opencv" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pandas" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pytorch" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=pytorch" alt="pytorch" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/scikit_learn" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/seaborn" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tensorflow" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tensorflow" alt="tensorflow" width="40" height="40"/> </a></p>
+### Languages & Backend Frameworks
+<p>
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,js,ts,fastapi,django,flask,react&theme=dark" alt="Python, C++, C, JavaScript, TypeScript, FastAPI, Django, Flask, React" title="Python, C++, C, JavaScript, TypeScript, FastAPI, Django, Flask, React" />
+</p>
 
+### GenAI, LLMs & Machine Learning
+<p>
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" width="42" height="42" alt="LangChain" title="LangChain" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg" width="42" height="42" alt="LangGraph" title="LangGraph" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/langsmith-color.svg" width="42" height="42" alt="LangSmith" title="LangSmith" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/openai.svg" width="42" height="42" alt="OpenAI" title="OpenAI" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/ollama/ffffff" width="42" height="42" alt="Ollama" title="Ollama" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="42" height="42" alt="HuggingFace" title="HuggingFace" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mlflow/0194E2" width="42" height="42" alt="MLflow" title="MLflow" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv&theme=dark" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV" title="PyTorch, TensorFlow, Scikit-learn, OpenCV" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" width="42" height="42" alt="Keras" title="Keras" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="42" height="42" alt="NumPy" title="NumPy" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="42" height="42" alt="Pandas" title="Pandas" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="42" height="42" alt="Matplotlib" title="Matplotlib" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="42" height="42" alt="Jupyter" title="Jupyter" />
+</p>
 
-## 📈 Contribution Graph
-[![Saket's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=saketjha34)](https://github.com/ashutosh00710/github-readme-activity-graph)
+### Databases, Vector DBs & Object Storage
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="PostgreSQL (pgvector), MySQL, MongoDB, Redis" title="PostgreSQL (pgvector), MySQL, MongoDB, Redis" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/pinecone-icon.svg" width="42" height="42" alt="Pinecone" title="Pinecone" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/qdrant/DC244C" width="42" height="42" alt="Qdrant" title="Qdrant" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/minio/C72E49" width="42" height="42" alt="MinIO" title="MinIO" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/aws-s3.svg" width="42" height="42" alt="Amazon S3" title="Amazon S3" />
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/saketjha34)
+### Cloud, DevOps & Developer Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,nginx,git,postman&theme=dark" alt="AWS, GCP, Docker, Kubernetes, Nginx, Git, Postman" title="AWS, GCP, Docker, Kubernetes, Nginx, Git, Postman" />
+</p>
+
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A1a1b27,50%3A70a5fd,100%3Abf91f3&height=3" width="100%" alt="Divider" />
+</div>
+
+## 🏆 GitHub Trophies & Achievements
+
+<div align="center">
+  <img src="./github-metrics.svg" alt="Saket's GitHub Trophies and Achievements" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A1a1b27,50%3A70a5fd,100%3Abf91f3&height=3" width="100%" alt="Divider" />
+</div>
+
+## 📈 Contribution Graph & GitHub Stats
+
+<div align="center">
+  <a href="https://github.com/saketjha34">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saketjha34&theme=tokyonight" width="95%" alt="Saket's GitHub Profile Details & Contribution Graph" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/saketjha34">
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=saketjha34&show_icons=true&theme=tokyonight&hide_border=true" height="175" alt="Saket's GitHub Stats" />
+  </a>
+  <a href="https://github.com/saketjha34">
+    <img src="https://streak-stats.demolab.com?user=saketjha34&theme=tokyonight&hide_border=true" height="175" alt="Saket's GitHub Streak" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/saketjha34?tab=repositories">
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=saketjha34&layout=compact&theme=tokyonight&hide_border=true&hide=html,css" height="165" alt="Most Used Languages" />
+  </a>
+  <a href="https://github.com/saketjha34">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=saketjha34&theme=tokyonight&utcOffset=5.5" height="165" alt="Productive Time (IST)" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saketjha34/saketjha34/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saketjha34/saketjha34/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/saketjha34/saketjha34/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1b27,50%3A70a5fd,100%3Abf91f3&height=120&section=footer&animation=twinkling" width="100%" alt="Footer" />
+</div>
