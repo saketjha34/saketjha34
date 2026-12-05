@@ -51,6 +51,15 @@ Apart from tech and gaming, I also enjoy listening to music, which is probably t
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A1a1b27,50%3A70a5fd,100%3Abf91f3&height=3" width="100%" alt="Divider" />
 </div>
 
+## ✍️ Latest Blog Posts
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0%3A1a1b27,50%3A70a5fd,100%3Abf91f3&height=3" width="100%" alt="Divider" />
+</div>
+
 ## 🛠️ Languages & Tools
 
 <div align="center">
@@ -132,11 +141,17 @@ Apart from tech and gaming, I also enjoy listening to music, which is probably t
 
 <div align="center">
   <a href="https://github.com/saketjha34?tab=repositories">
-    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=saketjha34&layout=compact&theme=tokyonight&hide_border=true&hide=html,css" height="165" alt="Most Used Languages" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=saketjha34&layout=compact&langs_count=20&hide=html&size_weight=0.2&count_weight=0.8&theme=tokyonight&hide_border=true" height="205" alt="Most Used Languages" />
   </a>
   <a href="https://github.com/saketjha34">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=saketjha34&theme=tokyonight&utcOffset=5.5" height="165" alt="Productive Time (IST)" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=saketjha34&theme=tokyonight&utcOffset=5.5" height="205" alt="Productive Time (IST)" />
   </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/gravity.svg" alt="GitHub Contribution Gravity Animation" />
 </div>
 
 <br/>
