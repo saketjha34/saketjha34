@@ -1,0 +1,60 @@
+name: Update README Visuals & Blog Posts
+
+on:
+  schedule:
+    # Runs every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/**"
+
+concurrency:
+  group: update-readme-main
+  cancel-in-progress: false
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate GitHub Profile Trophy SVG
+        uses: ryo-ma/github-profile-trophy@master
+        with:
+          username: ${{ github.repository_owner }}
+          output_path: ./assets/trophy.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          theme: tokyonight
+
+      - name: Generate Contribution Gravity SVG
+        uses: flycran/github-gravity@main
+        with:
+          username: ${{ github.repository_owner }}
+          text: "SAKET"
+          output-path: ./assets/gravity.svg
+          shape: "circle"
+          font-size: "48"
+          background-color: "transparent"
+          text-color: "#70a5fd"
+          css: "true"
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit and push generated SVGs
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          file_pattern: assets/
+          commit_message: "chore: update trophy and gravity svgs"
+          commit_user_name: "github-actions[bot]"
+          commit_user_email: "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Pull latest blog posts into README
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://saketjha34.github.io/feed.xml"
+          max_post_count: 5
