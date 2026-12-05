@@ -54,6 +54,11 @@ Apart from tech and gaming, I also enjoy listening to music, which is probably t
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Amazon ML Challenge 2026](https://saketjha34.github.io/blog/2026/amazon-ml-challenge-2026/)
+- [My Interview Experience at Tredence for DS Role](https://saketjha34.github.io/blog/2026/tredence-interview-experience/)
+- [Semantic Search with FAISS From Theory to Production](https://saketjha34.github.io/blog/2025/semantic-search-faiss/)
+- [Building Scalable Backend Systems with FastAPI and PostgreSQL](https://saketjha34.github.io/blog/2025/fastapi-postgresql/)
+- [Winning Kaggle Competition is a Piece of Cake!](https://saketjha34.github.io/blog/2024/kaggle-x-skill-assesment/)
 <!-- BLOG-POST-LIST:END -->
 
 <div align="center">
